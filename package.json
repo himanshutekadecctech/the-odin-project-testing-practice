@@ -1,0 +1,16 @@
+{
+  "name": "testing-practice",
+  "version": "1.0.0",
+  "description": "Jest testing practice",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.26.0",
+    "@babel/preset-env": "^7.26.0",
+    "babel-jest": "^29.7.0",
+    "jest": "^29.7.0"
+  }
+}
